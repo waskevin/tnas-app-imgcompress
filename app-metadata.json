@@ -1,0 +1,13 @@
+{
+  "name": "ImgCompress",
+  "source": "https://imgcompress.karimzouine.com",
+  "docker_image": "karimz1/imgcompress:1.1.0-rc.1",
+  "version": "1.1.0-rc.1",
+  "repository": "https://github.com/waskevin/tnas-app-imgcompress",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "ImgCompress container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
