@@ -17,6 +17,8 @@ ImgCompress 是一个可在自有 NAS 上运行的容器应用。
 - linux/amd64（x86_64）
 - linux/arm64（aarch64）
 
+官方 Compose 使用宿主端口 3001 映射容器端口 5000；ImgCompress 为无状态临时处理服务，官方最小部署不要求数据卷。
+
 镜像版本固定为 1.1.0-rc.1，不使用 latest。发布前应分别在 amd64 与 arm64 节点完成镜像拉取和启动检查。
 
 ## Docker 运行示例

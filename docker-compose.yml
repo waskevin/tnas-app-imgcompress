@@ -2,5 +2,7 @@ services:
   imgcompress:
     image: karimz1/imgcompress:1.1.0-rc.1
     restart: unless-stopped
+    ports:
+      - "3001:5000"
     environment:
       TZ: Asia/Shanghai
