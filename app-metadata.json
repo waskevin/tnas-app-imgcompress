@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Self-hosted web toolbox for compressing and converting images, removing backgrounds, and creating PDFs locally.",
-  "submission_status": "not_submitted"
+  "description": "Self-hosted web toolbox for compressing and converting images, removing backgrounds, and creating PDFs locally."
 }
